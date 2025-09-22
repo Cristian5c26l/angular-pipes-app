@@ -1,0 +1,5 @@
+<ul class="menu menu-vertical lg:menu-horizontal bg-base-200 rounded-box my-2"><!--Responsive menu-->
+  @for (route of routes; track $index) {
+    <li><a [routerLink]="route.path" routerLinkActive="text-accent">{{route.title}}</a></li>
+  }
+</ul>
